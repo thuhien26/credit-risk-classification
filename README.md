@@ -20,7 +20,7 @@ The tuned **Random Forest** models produced the following results on the held-ou
 | `NHOMNO` | 83.03% | 54.94% |
 | `NHOMNOMOI` | 82.63% | 54.13% |
 
-Macro-F1 provides important context because the debt groups are imbalanced. Results are from the notebook's recorded experiment. **The original credit datasets are not included in this repository.**
+Macro-F1 provides important context because the debt groups are imbalanced. Results are from the notebook's recorded experiment.
 
 ## Technologies
 
